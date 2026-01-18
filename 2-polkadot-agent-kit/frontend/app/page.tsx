@@ -1,9 +1,5 @@
-import { ConnectButton } from '@luno-kit/ui';
+import StakingDashboard from '@/components/StakingDashboard';
 
 export default function Home() {
-  return (
-    <div className={'flex justify-center p-4 w-full'}>
-      <ConnectButton />
-    </div>
-  );
+  return <StakingDashboard />;
 }
